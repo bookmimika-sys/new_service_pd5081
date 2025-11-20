@@ -1,0 +1,3 @@
+Nazwa usługi: Pierwsza diagnoza pacjenta za pomocą drzewa decyzyjnego
+Opis: Program pomaga dokonać pierwszej diagnozy przez zadawanie pytań na podstawie drzewa decyzyjnego. Po dokonaniu diagnozy dopiera odpowiedniego specjalistę.
+Cele: Udrożnienie dużego ruchu w służbie zdrowia i częściowe odciążenie lekarzy pierwszego kontaktu.

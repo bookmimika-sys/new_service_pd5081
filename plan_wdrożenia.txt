@@ -1,0 +1,8 @@
+Etapy wdrożenia:
+1. Przygotowanie infrastruktury IT - do 01.03.2026
+2. Przygotowanie DEMO aplikacji - do 1.04.2026
+3. Pierwsze testy z personelem - do 07.04.2026
+4. Poprawki - do 14.04.2026
+5. Szkolenie personelu - do 1.05.2026
+6. Działania marketingowe i informacyjne - do 1.06.2026
+7. Start Usługi do 1.07.2026
