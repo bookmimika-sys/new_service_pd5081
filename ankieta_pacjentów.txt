@@ -1,0 +1,4 @@
+Ankieta dla pacjentów:
+1. Czy spotkałeś się z problemem, w którym pierwsza wizyta u lekarza była zbędna i służyła tylko temu by przekierować Cię do konkretnego specjalisty? (tak/nie)
+2. Czy masz obawy dotyczące określenia pierwszej diagnozy przez AI? (tak/nie)
+3. Czy byłbyś gotowy podjąć się pierwszej diagnozy przez AI, gdyby znacznie skróciło to Twoje oczekiwane na specjalistę? (tak/nie)
