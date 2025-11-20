@@ -1,0 +1,4 @@
+Potencjalne ryzyka:
+1. Brak umiejętności technicznych (zwłaszcza dla starszej grupy pacjentów)
+2. Część diagnoz może być błędna (żaden algorytm nie daje 100% pewności) _> w tym przypadku kwestionariusz odpowiedzi powinien być przekazywany do lekarza
+3. Podawanie błędnych i niekompletnych odpowiedzi przez pacjentów
